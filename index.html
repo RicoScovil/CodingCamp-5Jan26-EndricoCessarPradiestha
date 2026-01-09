@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CodingCamp-5Jan26-EndricoPradiestha</h1>
+            <p>To-Do List Minimalis dengan CRUD dan Filter</p>
+        </header>
+
+        <main>
+            <!-- Form Input To-Do -->
+            <section class="input-section">
+                <h2>Tambah Tugas Baru</h2>
+                <form id="todo-form">
+                    <div class="form-group">
+                        <input type="text" id="todo-input" placeholder="Masukkan tugas baru..." required>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" id="date-input" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="status-input">
+                            <option value="pending">Pending</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i data-lucide="plus-circle"></i>
+                        Tambah Tugas
+                    </button>
+                </form>
+            </section>
+
+            <!-- Filter Section -->
+            <section class="filter-section">
+                <h2>Filter Tugas</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">
+                        <i data-lucide="list-todo"></i>
+                        Semua
+                    </button>
+                    <button class="filter-btn" data-filter="pending">
+                        <i data-lucide="clock"></i>
+                        Pending
+                    </button>
+                    <button class="filter-btn" data-filter="completed">
+                        <i data-lucide="check-circle"></i>
+                        Completed
+                    </button>
+                </div>
+            </section>
+
+            <!-- Display To-Do List -->
+            <section class="list-section">
+                <h2>Daftar Tugas</h2>
+                <div id="todo-count">0 tugas ditemukan</div>
+                <ul id="todo-list">
+                    <!-- To-do items akan dimasukkan di sini oleh JavaScript -->
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 CodingCamp To-Do List App</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
